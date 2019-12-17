@@ -1,6 +1,6 @@
 ## AutoBench 릴리즈 노트
-- ~~[v0.1.0](https://github.com/Mineru98/AutoBench/tree/124783670e0266d047b796cc5a901d53adab47b7)~~
 - [v0.2.0](https://github.com/Mineru98/AutoBench/tree/386e9ab72ecbe289d8099cc3c620fd63bace8c69)
+- ~~[v0.1.0](https://github.com/Mineru98/AutoBench/tree/124783670e0266d047b796cc5a901d53adab47b7)~~
 
 ## AutoBench 릴리즈 예정 사항
 - [v0.2.x](https://github.com/Mineru98/AutoBench/wiki/v0.2.x-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EA%B3%84%ED%9A%8D) : Linux, Windows 운영체제(32,64bit) 호환, 파일 확장자 추가 지원, 에러 감지
