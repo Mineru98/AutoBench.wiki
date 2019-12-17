@@ -3,4 +3,5 @@
 - ~~[v0.1.0](https://github.com/Mineru98/AutoBench/tree/124783670e0266d047b796cc5a901d53adab47b7)~~
 
 ## AutoBench 릴리즈 예정 사항
-- [v0.2.x](https://github.com/Mineru98/AutoBench/wiki/v0.2.x-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EA%B3%84%ED%9A%8D) : Linux, Windows 운영체제(32,64bit) 호환, 파일 확장자 추가 지원, 에러 감지
+- [v0.2.x](https://github.com/Mineru98/AutoBench/wiki/v0.2.x-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EA%B3%84%ED%9A%8D) : Linux, Windows 운영체제(32,64bit) 호환, 순위 필드 추가, 파일 확장자 추가 지원, 에러 감지
+- [v0.3.x](https://github.com/Mineru98/AutoBench/wiki/v0.3.x-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EA%B3%84%ED%9A%8D) : GUI 환경 추가 지원, 순위 범위 지정 추출, 모델명 검색 기능, 추출한 내용 기록 저장, 원하는 위치에 파일 추출
