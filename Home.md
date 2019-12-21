@@ -2,7 +2,7 @@
 - [v1.1.0](https://github.com/Mineru98/AutoBench/tree/v1.1.0)
 - [v1.0.1](https://github.com/Mineru98/AutoBench/tree/v1.0.1)
 - [v0.2.2](https://github.com/Mineru98/AutoBench/tree/v0.2.2)
-- [v0.2.1](https://github.com/Mineru98/AutoBench/tree/v0.2.1)
+- [v0.2.1](https://github.com/Mineru98/AutoBench/tree/8a72b42d3596490e020e396e4d4253d6734e35a0)
 - [v0.2.0](https://github.com/Mineru98/AutoBench/tree/386e9ab72ecbe289d8099cc3c620fd63bace8c69)
 - ~~[v0.1.0](https://github.com/Mineru98/AutoBench/tree/124783670e0266d047b796cc5a901d53adab47b7)~~
 
