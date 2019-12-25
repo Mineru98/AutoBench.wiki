@@ -1,5 +1,6 @@
 ## AutoBench 릴리즈 노트
-- [v1.1.0](https://github.com/Mineru98/AutoBench/tree/v1.1.0)
+- [v1.1.1](https://github.com/Mineru98/AutoBench/tree/febc862c826b4ae1ed4665bab8210aee3ff8efc7)
+- [v1.1.0](https://github.com/Mineru98/AutoBench/tree/35d4de8ce1713c2ab69a4c5dec64cd1e8893f2fe)
 - [v1.0.1](https://github.com/Mineru98/AutoBench/tree/6d96167d918567549b7270a1f858a4bcaf623c98)
 - [v0.2.2](https://github.com/Mineru98/AutoBench/tree/7aab8339dfbc626c27116a6ea140b2ad2d3eff73)
 - [v0.2.1](https://github.com/Mineru98/AutoBench/tree/8a72b42d3596490e020e396e4d4253d6734e35a0)
